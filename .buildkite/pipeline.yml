@@ -1,0 +1,3 @@
+steps:
+  - label: "Select demo jobs"
+    command: "python3 .buildkite/upload_jobs.py"
