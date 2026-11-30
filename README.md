@@ -1,5 +1,7 @@
 # vLLM KVC Benchmark 测试
 
+[Buildkite PR comment smoke test](.buildkite/README.md)
+
 基于 pytest 的 vLLM 长上下文 serving benchmark 脚本，用于对比 **KVC hot-score 缓存策略** 与 **Baseline** 在不同上下文长度下的性能。
 
 ## 环境要求
